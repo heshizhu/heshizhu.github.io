@@ -7,7 +7,7 @@
 - `ICLR 2027` [Lexical Conditional Memory: Decoupling Specialized Memory from Reasoning for Knowledge-Intensive Tasks](), Jinhui Chen, Ji Li, Li Cai, Xiangwen Liao, Wenhao Teng, Jun Zhao, Kang Liu, **Shizhu He**.
 - `ICLR 2027` [RubricEvo: Sustaining Learning Signals via Evolving Graph-based Multi-Level Rubrics in Open-Ended Reinforcement Learning](), Jiangrui Zhao, Nianhong Niu, Jun Zhao, Kang Liu, **Shizhu He**.
 - `ICLR 2027` [ResAdapt: Adaptive Resolution for Efficient Video Reasoning](), Huanxuan Liao, Zhongtao Jiang, Yupu Hao, Yuqiao Tan, **Shizhu He**, Wang Ben, Jun Zhao, Kun Xu, Kang Liu.
-- `ICLR 2027` [GOOSE: Which Video Does Not Belong? Multi-Video Reasoning for Out-of-Context Detection in Event Streams](), Shaoping Huang, Shuwen Xu, Haolin Ren, Zhaoxuan Wang, Jiahao Su, Kejian Zhu, Jiachun Li, Yumin.Zhong, Chenhao Yuan, Zhuoran Jin, **Shizhu He**, Kang Liu, Jun Zhao.
+- `ICLR 2027` [GOOSE: Which Video Does Not Belong? Multi-Video Reasoning for Out-of-Context Detection in Event Streams](), Shaoping Huang, Shuwen Xu, Haolin Ren, Zhaoxuan Wang, Jiahao Su, Kejian Zhu, Jiachun Li, Yumin Zhong, Chenhao Yuan, Zhuoran Jin, **Shizhu He**, Kang Liu, Jun Zhao.
 
 ## 2026
 - `EMNLP 2026` [SkillPyramid: A Hierarchical Skill Consolidation Framework for Self-Evolving Agents](https://aclanthology.org/2026.emnlp-main.1177/), Yuan Xiong, Miao Ziqi, Chen Qian, Lijun Li, Yequan Wang, **Shizhu He**, Jun Zhao, Kang Liu.

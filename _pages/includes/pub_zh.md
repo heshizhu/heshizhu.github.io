@@ -2,14 +2,26 @@
 
 # 📝 发表论文 
 
+## 2027
+- `ICLR 2027` [Lexical Conditional Memory: Decoupling Specialized Memory from Reasoning for Knowledge-Intensive Tasks](), Jinhui Chen, Ji Li, Li Cai, Xiangwen Liao, Wenhao Teng, Jun Zhao, Kang Liu, **Shizhu He**.
+- `ICLR 2027` [RubricEvo: Sustaining Learning Signals via Evolving Graph-based Multi-Level Rubrics in Open-Ended Reinforcement Learning](), Jiangrui Zhao, Nianhong Niu, Jun Zhao, Kang Liu, **Shizhu He**.
+- `ICLR 2027` [ResAdapt: Adaptive Resolution for Efficient Video Reasoning](), Huanxuan Liao, Zhongtao Jiang, Yupu Hao, Yuqiao Tan, **Shizhu He**, Wang Ben, Jun Zhao, Kun Xu, Kang Liu.
+- `ICLR 2027` [GOOSE: Which Video Does Not Belong? Multi-Video Reasoning for Out-of-Context Detection in Event Streams](), Shaoping Huang, Shuwen Xu, Haolin Ren, Zhaoxuan Wang, Jiahao Su, Kejian Zhu, Jiachun Li, Yumin Zhong, Chenhao Yuan, Zhuoran Jin, **Shizhu He**, Kang Liu, Jun Zhao.
+
 ## 2026
-- `ICML 2026` [Escaping the Subspace Trap: The Role of Optimizer Geometry in Model Width Expansion](), Jiabei Chen, Haoyu Wang, Yang Yu, Yao Xu, Liangdong Wang, Guang Liu, **Shizhu He**, Jun Zhao, Kang Liu.
-- `ICML 2026` [DV-World: Benchmarking Data Visualization Agents in Real-World Scenarios](), Jinxiang Meng, Shaoping Huang, Fangyu Lei, Jingyu Guo, Haoxiang Liu, Jiahao Su, Sihan Wang, Yao Wang, Enrui Wang, Ye Yang, Hongze Chai, Jinming Lyu, Anbang Yu, Huangjing Zhang, Yitong Zhang, Yiming Huang, Zeyao Ma, **Shizhu He**, Jun Zhao, Kang Liu.
-- `ACL 2026` [Harmonizing the Past, Present, and Future: A Null-Space Constrained Region-Specific Method for Continual Learning in LLMs](), Jinhui Chen, **Shizhu He**, Xingchang Yang, Huanxuan Liao, Yequan Wang, Xiangwen Liao, Wenhao Teng, Kang Liu, Jun Zhao.
-- `ACL 2026` [Spectral Disentanglement: Rank-Aware Task Adaptation for Rehearsal-free Continual Learning in LLMs](), Huanxuan Liao, **Shizhu He**, Yupu Hao, Yequan Wang, Wenhao Teng, Xiangwen Liao, Jun Zhao, Kang Liu.
-- `ACL 2026` [Shuttle Between Symbolic Instructions and Neural Parameters of Large Language Models](), Wangtao Sun, Haotian Xu, Huanxuan Liao, Xuanqing Yu, Zhongtao Jiang, **Shizhu He**, Jun Zhao, Kang Liu.
-- `ACL 2026` [GATE: Graph-based Adaptive Tool Evolution Across Diverse Tasks](), Jianwen Luo, Yiming Huang, Jinxiang Meng, Fangyu Lei, **Shizhu He**, Xiao Liu, Shanshan Jiang, Bin Dong, Jun Zhao, Kang Liu.
-- `ACL 2026` [Progressive Re-ranking for Multimodal Retrieval-Augmented Generation via Curriculum Learning](), Zhu Min, Yanchao Hao, Jian Liu, **Shizhu He**, Xi Chen.
+- `EMNLP 2026` [SkillPyramid: A Hierarchical Skill Consolidation Framework for Self-Evolving Agents](https://aclanthology.org/2026.emnlp-main.1177/), Yuan Xiong, Miao Ziqi, Chen Qian, Lijun Li, Yequan Wang, **Shizhu He**, Jun Zhao, Kang Liu.
+- `EMNLP 2026` [Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies](https://aclanthology.org/2026.emnlp-main.1173/), Yuqiao Tan, Minzheng Wang, **Shizhu He**, Huanxuan Liao, Chengfeng Zhao, Tian Liang, Jun Zhao, Kang Liu.
+- `EMNLP 2026 Findings` [Neural Procedural Memory: Empowering LLM Agents with Implicit Activation Steering](https://aclanthology.org/2026.findings-emnlp.856/), Chengfeng Zhao, Yuqiao Tan, **Shizhu He**, Yequan Wang, Jun Zhao, Kang Liu.
+- `EMNLP 2026 Findings` [Case-based Statute Retrieval for Multi-turn Legal Consultation with Fact-level and Rationale-level Mixed Evidence Graphs](https://aclanthology.org/2026.findings-emnlp.2013/), Wanli Wu, **Shizhu He**, Yanchao Hao, Jun Zhao, Kang Liu.
+- `EMNLP Demo` [MemTools: A Unified Research Framework for Interoperable Agent Memory](https://aclanthology.org/2026.emnlp-demos.41/), Chengfeng Zhao, Jinhui Chen, Sirui Liang, **Shizhu He**, Yequan Wang, Jun Zhao, Kang Liu.
+- `NLPCC` [More Thinking Is Not Always Better: Structural and Semantic Factors of Complex Reasoning Tasks in LLMs](), Hui Jiang, **Shizhu He**, Kang Liu, Jun Zhao.
+- `ICML 2026` [Escaping the Subspace Trap: The Role of Optimizer Geometry in Model Width Expansion](https://proceedings.mlr.press/v306/chen26eq.html), Jiabei Chen, Haoyu Wang, Yang Yu, Yao Xu, Liangdong Wang, Guang Liu, **Shizhu He**, Jun Zhao, Kang Liu.
+- `ICML 2026` [DV-World: Benchmarking Data Visualization Agents in Real-World Scenarios](https://proceedings.mlr.press/v306/meng26d.html), Jinxiang Meng, Shaoping Huang, Fangyu Lei, Jingyu Guo, Haoxiang Liu, Jiahao Su, Sihan Wang, Yao Wang, Enrui Wang, Ye Yang, Hongze Chai, Jinming Lyu, Anbang Yu, Huangjing Zhang, Yitong Zhang, Yiming Huang, Zeyao Ma, **Shizhu He**, Jun Zhao, Kang Liu.
+- `ACL 2026` [Harmonizing the Past, Present, and Future: A Null-Space Constrained Region-Specific Method for Continual Learning in LLMs](https://aclanthology.org/2026.acl-long.1244/), Jinhui Chen, **Shizhu He**, Xingchang Yang, Huanxuan Liao, Yequan Wang, Xiangwen Liao, Wenhao Teng, Kang Liu, Jun Zhao.
+- `ACL 2026` [Spectral Disentanglement: Rank-Aware Task Adaptation for Rehearsal-free Continual Learning in LLMs](https://aclanthology.org/2026.acl-long.334/), Huanxuan Liao, **Shizhu He**, Yupu Hao, Yequan Wang, Wenhao Teng, Xiangwen Liao, Jun Zhao, Kang Liu.
+- `ACL 2026` [Shuttle Between Symbolic Instructions and Neural Parameters of Large Language Models](https://aclanthology.org/2026.acl-long.1269/), Wangtao Sun, Haotian Xu, Huanxuan Liao, Xuanqing Yu, Zhongtao Jiang, **Shizhu He**, Jun Zhao, Kang Liu.
+- `ACL 2026` [GATE: Graph-based Adaptive Tool Evolution Across Diverse Tasks](https://aclanthology.org/2026.acl-long.87/), Jianwen Luo, Yiming Huang, Jinxiang Meng, Fangyu Lei, **Shizhu He**, Xiao Liu, Shanshan Jiang, Bin Dong, Jun Zhao, Kang Liu.
+- `ACL 2026` [Progressive Re-ranking for Multimodal Retrieval-Augmented Generation via Curriculum Learning](https://aclanthology.org/2026.findings-acl.2045/), Zhu Min, Yanchao Hao, Jian Liu, **Shizhu He**, Xi Chen.
 - `ICLR 2026` [DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle](https://arxiv.org/abs/2512.04324), Fangyu Lei, Jinxiang Meng, Yiming Huang, Junjie zhao, Yitong Zhang, Jianwen Luo, Xin Zou, Ruiyi Yang, Wenbo Shi, Yan Gao, **Shizhu He**, Jun Zhao, Zuo Wang, Qian Liu, Yang Wang, Wang Ke, Kang Liu.
 - `AAAI 2026` [TaREx: Reinforcement Learning for Code-Driven Table Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/40415), Fangyu Lei, Jinxiang Meng, Yiming Huang, **Shizhu He**, Jun Zhao,  Kang Liu.
 - `AAAI 2026` [QuarK: Query-Aware Unstructured Sparsity with Recoverable KV Cache Channel Pruning](https://arxiv.org/abs/2508.15212), Huanxuan Liao,  **Shizhu He**, Jun Zhao,  Kang Liu.
